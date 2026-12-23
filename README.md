@@ -26,7 +26,6 @@ Portfolio ....... dckuldeepahir.github.io/portfolio
 🏭 Company B2B website — built for my own clothing manufacturing company (Daas Creation)
 📱 Apps — MySevaSetu, MyKarigar, Smart-Ride-AI
 🧰 Tech I work with
-+4
 📚 Currently learning
 AWS cloud concepts • Kubernetes • Terraform • Networking — free route, hands-on, project by project.
 
