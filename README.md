@@ -38,5 +38,5 @@ Portfolio ....... dckuldeepahir.github.io/portfolio
 AWS cloud concepts • Kubernetes • Terraform • Networking — free route, hands-on, project by project.
 
 ## 📫 Reach me
-🌐 https://dckuldeepahir.github.io/portfolio/ · 💻 https://github.com/dckuldeepahir
-🌐 https://www.linkedin.com/in/kuldeep-ahir-16b50a358/
+🌐 https://dckuldeepahir.github.io/portfolio/ · 💻 https://github.com/dckuldeepahir ·
+🌐 https://www.linkedin.com/in/dckuldeepahir/
