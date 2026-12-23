@@ -18,6 +18,7 @@ Focus ........... Linux | Docker | CI/CD | AWS
 Goal ............ DevOps Internship (8th sem)
 Portfolio ....... dckuldeepahir.github.io/portfolio
 ---------------------------------------------
+```
 🛠️ What I've built
 🌐 Portfolio website — live on GitHub Pages, containerised with Docker (nginx, port 8080)
 ⚙️ CI/CD pipeline — GitHub Actions auto-builds my Docker image on every push
