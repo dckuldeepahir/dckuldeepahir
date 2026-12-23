@@ -39,3 +39,4 @@ AWS cloud concepts • Kubernetes • Terraform • Networking — free route, h
 
 ## 📫 Reach me
 🌐 https://dckuldeepahir.github.io/portfolio/ · 💻 https://github.com/dckuldeepahir
+🌐 https://www.linkedin.com/in/kuldeep-ahir-16b50a358/
